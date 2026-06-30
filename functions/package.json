@@ -1,0 +1,11 @@
+{
+  "name": "deadline-guardian-ai-functions",
+  "private": true,
+  "main": "index.cjs",
+  "engines": {
+    "node": "20"
+  },
+  "dependencies": {
+    "firebase-functions": "^7.2.5"
+  }
+}

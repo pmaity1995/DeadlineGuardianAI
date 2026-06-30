@@ -1,0 +1,2995 @@
+{
+  "goals": [],
+  "profiles": [
+    {
+      "email": "prasantamaity549@gmail.com",
+      "name": "Prasanta Maity",
+      "jobTitle": "Lead Engineer",
+      "careerGoal": "Become an expert in AI-augmented engineering",
+      "timezone": "America/Los_Angeles",
+      "preferredWorkingHours": "09:00 - 17:00",
+      "skills": [
+        {
+          "name": "React",
+          "level": 2,
+          "xp": 240
+        },
+        {
+          "name": "TypeScript",
+          "level": 1,
+          "xp": 90
+        }
+      ],
+      "productivityHistory": [
+        {
+          "date": "2026-06-29",
+          "score": 95
+        }
+      ]
+    },
+    {
+      "email": "prasantamaity02011964@gmail.com",
+      "name": "Pathikrit Maity",
+      "jobTitle": "Software Developer",
+      "careerGoal": "Become an expert in AI-augmented engineering",
+      "timezone": "America/Los_Angeles",
+      "preferredWorkingHours": "09:00 - 17:00",
+      "skills": [
+        {
+          "name": "React",
+          "level": 2,
+          "xp": 240
+        },
+        {
+          "name": "TypeScript",
+          "level": 1,
+          "xp": 90
+        },
+        {
+          "name": "Node.js",
+          "level": 1,
+          "xp": 40
+        },
+        {
+          "name": "Gemini APIs",
+          "level": 1,
+          "xp": 10
+        }
+      ],
+      "productivityHistory": [
+        {
+          "date": "2026-06-29",
+          "score": 85
+        }
+      ]
+    }
+  ],
+  "billing": [],
+  "users": [
+    {
+      "email": "prasantamaity549@gmail.com",
+      "name": "Prasanta Maity",
+      "passwordHash": "b498fe486702c92fb25d56683c02d79e1e02c9d7ca3803edecd9660f84652e84",
+      "createdAt": "2026-06-29T07:06:24.777Z"
+    },
+    {
+      "email": "prasantamaity02011964@gmail.com",
+      "name": "Pathikrit Maity",
+      "passwordHash": "8f09d4763f48e381b9cd8935a5e1ce2853f22a390bb1c350a2ba64548d89eb16",
+      "createdAt": "2026-06-29T07:18:51.718Z"
+    },
+    {
+      "uid": "kqxs96TpYxSIhR68lJlAoWErW6l2",
+      "email": "farmbot394@gmail.com",
+      "username": "pmaity1995",
+      "name": "PATHIKRIT MAITY",
+      "provider": "firebase",
+      "emailVerified": true,
+      "createdAt": "2026-06-29T13:34:33.647Z",
+      "updatedAt": "2026-06-30T13:37:06.532Z"
+    },
+    {
+      "uid": "dg-browser-1782828092072",
+      "email": "dg-browser-1782828092072@example.com",
+      "username": "dg-browser-1782828",
+      "name": "Browser QA User",
+      "provider": "firebase",
+      "emailVerified": true,
+      "createdAt": "2026-06-30T14:02:38.269Z",
+      "updatedAt": "2026-06-30T14:13:00.266Z"
+    },
+    {
+      "uid": "sCct8JlStUMJtwZk6WpGc0R0Q5P2",
+      "email": "pmaity1995@rediffmail.com",
+      "username": "pmaity1996",
+      "name": "PATHIKRIT MAITY",
+      "provider": "firebase",
+      "emailVerified": true,
+      "createdAt": "2026-06-30T13:41:57.512Z",
+      "updatedAt": "2026-06-30T14:24:44.043Z",
+      "photoURL": "https://firebasestorage.googleapis.com/v0/b/deadline-guardian-ai-bd293.firebasestorage.app/o/users%2FsCct8JlStUMJtwZk6WpGc0R0Q5P2%2Fprofile%2Favatar-1782827123105.jpg?alt=media&token=50e3b0c4-31cc-46fa-861d-6ccc9800e328"
+    }
+  ],
+  "users_data": {
+    "usr_2b59b9e1": {
+      "uid": "usr_2b59b9e1",
+      "email": "prasantamaity549@gmail.com",
+      "goals": [
+        {
+          "id": "goal-usr_2b59b9e1-1",
+          "userId": "usr_2b59b9e1",
+          "title": "Read \"Atomic Habits\" book",
+          "deadline": "2026-06-26",
+          "difficulty": "low",
+          "availableHoursPerDay": 1,
+          "description": "Read James Clear's Atomic Habits to understand systems-based personal productivity and habit building.",
+          "goalSummary": "Establish identity-based habits and construct a 1% daily improvement plan.",
+          "priority": "low",
+          "riskLevel": "low",
+          "estimatedEffortHours": 0,
+          "subtasks": [
+            {
+              "id": "sub-usr_2b59b9e1-1-1",
+              "title": "Purchase or download the book",
+              "description": "Get digital or audio version of the book.",
+              "dueDate": "2026-06-24",
+              "estimatedHours": 1,
+              "completed": true,
+              "completedAt": "2026-06-24T07:08:51.915Z"
+            },
+            {
+              "id": "sub-usr_2b59b9e1-1-2",
+              "title": "Read chapters 1 to 10 on habit loops",
+              "description": "Learn about the cue, craving, response, and reward.",
+              "dueDate": "2026-06-25",
+              "estimatedHours": 2,
+              "completed": true,
+              "completedAt": "2026-06-25T07:08:51.915Z"
+            },
+            {
+              "id": "sub-usr_2b59b9e1-1-3",
+              "title": "Summarize the four laws of behavior change",
+              "description": "Write down key notes for making habits obvious, attractive, easy, and satisfying.",
+              "dueDate": "2026-06-26",
+              "estimatedHours": 1,
+              "completed": true,
+              "completedAt": "2026-06-26T07:08:51.915Z"
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-24",
+              "task": "Purchase or download Atomic Habits book and configure reading environment",
+              "durationHours": 1
+            },
+            {
+              "date": "2026-06-25",
+              "task": "Read chapters 1 to 10 and note habit cues",
+              "durationHours": 2
+            },
+            {
+              "date": "2026-06-26",
+              "task": "Summarize takeaways on four laws of behavior change",
+              "durationHours": 1
+            }
+          ],
+          "warnings": [],
+          "nextBestAction": "Apply the 2-Minute Rule to your next high-priority coding task.",
+          "progressPercentage": 100,
+          "productivityScore": 100,
+          "createdAt": "2026-06-29T07:08:51.915Z",
+          "updatedAt": "2026-06-29T08:23:21.322Z"
+        },
+        {
+          "id": "goal-usr_2b59b9e1-2",
+          "userId": "usr_2b59b9e1",
+          "title": "Organize personal study notes",
+          "deadline": "2026-06-28",
+          "difficulty": "low",
+          "availableHoursPerDay": 2,
+          "description": "Consolidate and digitize loose note papers and scattered markdown files from recent bootcamps.",
+          "goalSummary": "Structure system notes by topic folder and index key code snippets for quick lookup.",
+          "priority": "low",
+          "riskLevel": "low",
+          "estimatedEffortHours": 0,
+          "subtasks": [
+            {
+              "id": "sub-usr_2b59b9e1-2-1",
+              "title": "Collect scattered paper notes and digital files",
+              "description": "Retrieve items from desk drawers, bookmarks, and local desktop downloads.",
+              "dueDate": "2026-06-26",
+              "estimatedHours": 2,
+              "completed": true,
+              "completedAt": "2026-06-26T07:08:51.915Z"
+            },
+            {
+              "id": "sub-usr_2b59b9e1-2-2",
+              "title": "Categorize by subject folders (Frontend, Backend, DevOps)",
+              "description": "Sort files neatly into logical topic folders.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 2,
+              "completed": true,
+              "completedAt": "2026-06-27T07:08:51.915Z"
+            },
+            {
+              "id": "sub-usr_2b59b9e1-2-3",
+              "title": "Digitize core snippets into centralized markdown directory",
+              "description": "Save code templates as searchable snippets.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 2,
+              "completed": true,
+              "completedAt": "2026-06-28T07:08:51.915Z"
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-26",
+              "task": "Gather and index loose bootcamp paper notes",
+              "durationHours": 2
+            },
+            {
+              "date": "2026-06-27",
+              "task": "Sort notes into frontend, backend, and infrastructure folders",
+              "durationHours": 2
+            },
+            {
+              "date": "2026-06-28",
+              "task": "Digitize core snippets into structured markdown folder",
+              "durationHours": 2
+            }
+          ],
+          "warnings": [],
+          "nextBestAction": "Upload the summarized index to your personal backup drive.",
+          "progressPercentage": 100,
+          "productivityScore": 100,
+          "createdAt": "2026-06-29T07:08:51.915Z",
+          "updatedAt": "2026-06-29T08:23:21.322Z"
+        },
+        {
+          "id": "goal-usr_2b59b9e1-3",
+          "userId": "usr_2b59b9e1",
+          "title": "Update LinkedIn profile",
+          "deadline": "2026-07-04",
+          "difficulty": "medium",
+          "availableHoursPerDay": 2,
+          "description": "Optimize professional profile to increase inbound recruiter engagement.",
+          "goalSummary": "Refresh professional summary, list recent project milestones, and request skills endorsements.",
+          "priority": "low",
+          "riskLevel": "low",
+          "estimatedEffortHours": 4,
+          "subtasks": [
+            {
+              "id": "sub-usr_2b59b9e1-3-1",
+              "title": "Rewrite professional headline and about bio section",
+              "description": "Draft an engaging, keywords-optimized professional summary.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 1,
+              "completed": true,
+              "completedAt": "2026-06-28T07:08:51.915Z"
+            },
+            {
+              "id": "sub-usr_2b59b9e1-3-2",
+              "title": "Detail achievements from your latest Hackathon React Frontend project",
+              "description": "Describe technical challenges, frameworks used, and measurable results.",
+              "dueDate": "2026-07-01",
+              "estimatedHours": 2,
+              "completed": false
+            },
+            {
+              "id": "sub-usr_2b59b9e1-3-3",
+              "title": "Request recommendations from former team leads and colleagues",
+              "description": "Send friendly direct outreach asking for recommendations on key achievements.",
+              "dueDate": "2026-07-04",
+              "estimatedHours": 2,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-28",
+              "task": "Draft headlines, professional summaries, and review skills list",
+              "durationHours": 1
+            },
+            {
+              "date": "2026-07-01",
+              "task": "Detail key project outcomes and add relevant visual links",
+              "durationHours": 2
+            },
+            {
+              "date": "2026-07-04",
+              "task": "Send recommendations request outreach to professional circle",
+              "durationHours": 2
+            }
+          ],
+          "warnings": [
+            "Ensure profile photo is up-to-date and professional."
+          ],
+          "nextBestAction": "Draft a personalized message to 3 colleagues requesting skill recommendations.",
+          "progressPercentage": 33,
+          "productivityScore": 33,
+          "createdAt": "2026-06-29T07:08:51.915Z",
+          "updatedAt": "2026-06-29T08:23:21.322Z"
+        },
+        {
+          "id": "goal-usr_2b59b9e1-4",
+          "userId": "usr_2b59b9e1",
+          "title": "Complete Docker fundamentals course",
+          "deadline": "2026-07-03",
+          "difficulty": "medium",
+          "availableHoursPerDay": 3,
+          "description": "Learn containerization basics, multi-stage builds, and docker-compose management.",
+          "goalSummary": "Master core container operations, image optimization, and volume mounts.",
+          "priority": "medium",
+          "riskLevel": "low",
+          "estimatedEffortHours": 3,
+          "subtasks": [
+            {
+              "id": "sub-usr_2b59b9e1-4-1",
+              "title": "Complete lecture modules on Containers vs VMs and Basic Commands",
+              "description": "Watch standard online training modules and practice CLI commands.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 3,
+              "completed": true,
+              "completedAt": "2026-06-27T07:08:51.915Z"
+            },
+            {
+              "id": "sub-usr_2b59b9e1-4-2",
+              "title": "Practice writing Dockerfiles for React and Node.js applications",
+              "description": "Configure layer caching and multi-stage production builds.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 3,
+              "completed": true,
+              "completedAt": "2026-06-28T07:08:51.915Z"
+            },
+            {
+              "id": "sub-usr_2b59b9e1-4-3",
+              "title": "Set up a multi-container database & api flow using Docker Compose",
+              "description": "Coordinate service linkages and configure environment ports.",
+              "dueDate": "2026-07-02",
+              "estimatedHours": 3,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-27",
+              "task": "Watch lectures and practice core Docker terminal commands",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-06-28",
+              "task": "Write optimized multi-stage Dockerfiles for node and client builds",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-02",
+              "task": "Compose container linkages and test environment variables passing",
+              "durationHours": 3
+            }
+          ],
+          "warnings": [
+            "Ensure local Docker Desktop has sufficient system resources allocated."
+          ],
+          "nextBestAction": "Practice creating multi-stage Dockerfiles to minimize asset bundle size.",
+          "progressPercentage": 67,
+          "productivityScore": 67,
+          "createdAt": "2026-06-29T07:08:51.915Z",
+          "updatedAt": "2026-06-29T08:23:21.322Z"
+        },
+        {
+          "id": "goal-usr_2b59b9e1-5",
+          "userId": "usr_2b59b9e1",
+          "title": "Build personal portfolio website",
+          "deadline": "2026-07-07",
+          "difficulty": "high",
+          "availableHoursPerDay": 4,
+          "description": "Create an interactive, accessible portfolio showcasing completed engineering projects.",
+          "goalSummary": "Develop responsive layouts, interactive project bento grids, and contact form handlers.",
+          "priority": "medium",
+          "riskLevel": "low",
+          "estimatedEffortHours": 9,
+          "subtasks": [
+            {
+              "id": "sub-usr_2b59b9e1-5-1",
+              "title": "Design wireframe sketches and draft content copywriting",
+              "description": "Outline layout blueprints and define main taglines.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 3,
+              "completed": true,
+              "completedAt": "2026-06-27T07:08:51.915Z"
+            },
+            {
+              "id": "sub-usr_2b59b9e1-5-2",
+              "title": "Build custom CSS layout structures and interactive bento components",
+              "description": "Style bento elements with modern tailwind gradients.",
+              "dueDate": "2026-07-01",
+              "estimatedHours": 3,
+              "completed": false
+            },
+            {
+              "id": "sub-usr_2b59b9e1-5-3",
+              "title": "Configure contact form with serverless handler integration",
+              "description": "Establish api triggers to receive user messages.",
+              "dueDate": "2026-07-04",
+              "estimatedHours": 3,
+              "completed": false
+            },
+            {
+              "id": "sub-usr_2b59b9e1-5-4",
+              "title": "Deploy the final static build using cloud hosting provider",
+              "description": "Bind custom DNS settings and secure HTTPS endpoints.",
+              "dueDate": "2026-07-07",
+              "estimatedHours": 3,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-27",
+              "task": "Review inspiration designs and write copywriting for projects",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-01",
+              "task": "Implement desktop-first grid styles and dynamic details modals",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-04",
+              "task": "Configure form API endpoints and secure custom domains",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-07",
+              "task": "Build optimized output bundles and push live deployment",
+              "durationHours": 3
+            }
+          ],
+          "warnings": [
+            "Consider page loading performance with compressed media assets."
+          ],
+          "nextBestAction": "Optimize project showcase cards for high contrast and modern typography.",
+          "progressPercentage": 25,
+          "productivityScore": 25,
+          "createdAt": "2026-06-29T07:08:51.915Z",
+          "updatedAt": "2026-06-29T08:23:21.322Z"
+        },
+        {
+          "id": "goal-usr_2b59b9e1-6",
+          "userId": "usr_2b59b9e1",
+          "title": "Learn Terraform basics",
+          "deadline": "2026-07-01",
+          "difficulty": "medium",
+          "availableHoursPerDay": 2,
+          "description": "Understand Infrastructure as Code principles using HashiCorp Configuration Language (HCL).",
+          "goalSummary": "Learn declarative syntax, resource provisioning, state tracking, and remote backend configs.",
+          "priority": "medium",
+          "riskLevel": "medium",
+          "estimatedEffortHours": 4,
+          "subtasks": [
+            {
+              "id": "sub-usr_2b59b9e1-6-1",
+              "title": "Study HCL syntax, providers, and basic resource declarations",
+              "description": "Complete reading modules and practice local code templates.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 2,
+              "completed": true,
+              "completedAt": "2026-06-27T07:08:51.915Z"
+            },
+            {
+              "id": "sub-usr_2b59b9e1-6-2",
+              "title": "Provision local resources using Docker provider locally",
+              "description": "Spin up containers programmatically using terraform configs.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 2,
+              "completed": false
+            },
+            {
+              "id": "sub-usr_2b59b9e1-6-3",
+              "title": "Configure remote state storage with locking using AWS S3 & DynamoDB",
+              "description": "Setup robust state safeguards for remote teams.",
+              "dueDate": "2026-07-01",
+              "estimatedHours": 2,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-27",
+              "task": "Watch syntax introductory modules and review provider structures",
+              "durationHours": 2
+            },
+            {
+              "date": "2026-06-28",
+              "task": "Construct and apply your first local configuration file",
+              "durationHours": 2
+            },
+            {
+              "date": "2026-07-01",
+              "task": "Configure cloud backend storage and test state locking",
+              "durationHours": 2
+            }
+          ],
+          "warnings": [
+            "Delayed Milestone: 'Provision local resources' was set for yesterday but remains pending.",
+            "Short timeline: 2 days remaining to complete the rest of the course modules."
+          ],
+          "nextBestAction": "Complete the local Docker provider resource provisioning exercise immediately.",
+          "progressPercentage": 33,
+          "productivityScore": 33,
+          "createdAt": "2026-06-29T07:08:51.915Z",
+          "updatedAt": "2026-06-29T08:23:21.322Z"
+        },
+        {
+          "id": "goal-usr_2b59b9e1-7",
+          "userId": "usr_2b59b9e1",
+          "title": "Prepare for software engineering interview",
+          "deadline": "2026-06-30",
+          "difficulty": "high",
+          "availableHoursPerDay": 8,
+          "description": "Technical and behavioral preparation for upcoming major platform role.",
+          "goalSummary": "Review high-frequency coding patterns, scale-out architectures, and soft skills answers.",
+          "priority": "high",
+          "riskLevel": "high",
+          "estimatedEffortHours": 8,
+          "subtasks": [
+            {
+              "id": "sub-usr_2b59b9e1-7-1",
+              "title": "Revise arrays, hash maps, trees, and graphs algorithmic patterns",
+              "description": "Practice top high-frequency coding problems focusing on optimal complexity.",
+              "dueDate": "2026-06-26",
+              "estimatedHours": 4,
+              "completed": true,
+              "completedAt": "2026-06-26T07:08:51.915Z"
+            },
+            {
+              "id": "sub-usr_2b59b9e1-7-2",
+              "title": "Draft STAR-method responses for top behavioral leadership scenarios",
+              "description": "Structure answers for soft skills, conflict resolution, and leadership lessons.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 4,
+              "completed": true,
+              "completedAt": "2026-06-27T07:08:51.915Z"
+            },
+            {
+              "id": "sub-usr_2b59b9e1-7-3",
+              "title": "Conduct mock technical whiteboard session under timed pressure",
+              "description": "Perform whiteboard mock simulation and evaluate edge cases.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 4,
+              "completed": false
+            },
+            {
+              "id": "sub-usr_2b59b9e1-7-4",
+              "title": "Study system design scaling patterns, load balancers, and caching tiers",
+              "description": "Review multi-region setups, DB replication, and proxy rules.",
+              "dueDate": "2026-06-30",
+              "estimatedHours": 4,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-26",
+              "task": "Revise big-O notation and solve algorithmic patterns",
+              "durationHours": 4
+            },
+            {
+              "date": "2026-06-27",
+              "task": "Formulate clean stories for behavioral questions",
+              "durationHours": 4
+            },
+            {
+              "date": "2026-06-28",
+              "task": "Conduct mock whiteboard technical coding interview sessions",
+              "durationHours": 4
+            },
+            {
+              "date": "2026-06-30",
+              "task": "Revise database replication, caching, and scalable load balancers",
+              "durationHours": 4
+            }
+          ],
+          "warnings": [
+            "Critical Overdue: Mock whiteboard tech session is overdue.",
+            "Extremely high pressure: 1 day left before the interview date."
+          ],
+          "nextBestAction": "Run through a timed 45-minute coding simulation on a dynamic array problem.",
+          "progressPercentage": 50,
+          "productivityScore": 50,
+          "createdAt": "2026-06-29T07:08:51.915Z",
+          "updatedAt": "2026-06-29T08:23:21.322Z"
+        },
+        {
+          "id": "goal-usr_2b59b9e1-8",
+          "userId": "usr_2b59b9e1",
+          "title": "Complete AWS Solutions Architect preparation",
+          "deadline": "2026-07-02",
+          "difficulty": "high",
+          "availableHoursPerDay": 4,
+          "description": "Study core cloud services to pass the AWS Certified Solutions Architect Associate exam.",
+          "goalSummary": "Review architectural best practices across compute, storage, networking, and security tiers.",
+          "priority": "high",
+          "riskLevel": "high",
+          "estimatedEffortHours": 9,
+          "subtasks": [
+            {
+              "id": "sub-usr_2b59b9e1-8-1",
+              "title": "Study AWS global infrastructure, EC2 virtual servers, and IAM roles",
+              "description": "Complete module notes and review policy definitions.",
+              "dueDate": "2026-06-26",
+              "estimatedHours": 3,
+              "completed": true,
+              "completedAt": "2026-06-26T07:08:51.915Z"
+            },
+            {
+              "id": "sub-usr_2b59b9e1-8-2",
+              "title": "Configure isolated VPC subnets, NAT gateways, and routing tables in a lab",
+              "description": "Construct mock architectures and configure network rules.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 3,
+              "completed": false
+            },
+            {
+              "id": "sub-usr_2b59b9e1-8-3",
+              "title": "Practice setup of RDS and DynamoDB multi-region databases",
+              "description": "Set up replication rules and understand failover conditions.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 3,
+              "completed": false
+            },
+            {
+              "id": "sub-usr_2b59b9e1-8-4",
+              "title": "Complete full solutions architect practice test under timed exam rules",
+              "description": "Solve sixty-five complex questions inside the simulator.",
+              "dueDate": "2026-07-02",
+              "estimatedHours": 3,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-26",
+              "task": "Study core computing, billing boundaries, and IAM principles",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-06-27",
+              "task": "Create multi-subnet VPCs and test security rules",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-06-28",
+              "task": "Deploy RDS databases and test load balancing config",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-02",
+              "task": "Take mock solutions architect exam and review incorrect answers",
+              "durationHours": 3
+            }
+          ],
+          "warnings": [
+            "Urgent Schedule Deficit: Multiple cloud labs are behind schedule by 2 days.",
+            "Only 3 days left with 3 major syllabus domains remaining."
+          ],
+          "nextBestAction": "Complete the VPC subnets configuration and routing tables lab today.",
+          "progressPercentage": 25,
+          "productivityScore": 25,
+          "createdAt": "2026-06-29T07:08:51.915Z",
+          "updatedAt": "2026-06-29T08:23:21.322Z"
+        },
+        {
+          "id": "goal-usr_2b59b9e1-9",
+          "userId": "usr_2b59b9e1",
+          "title": "Submit Hackathon Project before deadline",
+          "deadline": "2026-06-30",
+          "difficulty": "high",
+          "availableHoursPerDay": 6,
+          "description": "Submit the Deadline Guardian AI full-stack submission before the official review window closes.",
+          "goalSummary": "Verify backend API stability, polish user dashboard charts, and connect live OAuth sync.",
+          "priority": "urgent",
+          "riskLevel": "high",
+          "estimatedEffortHours": 4,
+          "subtasks": [
+            {
+              "id": "sub-usr_2b59b9e1-9-1",
+              "title": "Implement responsive dashboard views and mobile drawer layout",
+              "description": "Structure layout metrics with clean grid spacing.",
+              "dueDate": "2026-06-26",
+              "estimatedHours": 4,
+              "completed": true,
+              "completedAt": "2026-06-26T07:08:51.915Z"
+            },
+            {
+              "id": "sub-usr_2b59b9e1-9-2",
+              "title": "Wire up backend API endpoints and secure credentials proxy routing",
+              "description": "Establish safe local express server routes.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 4,
+              "completed": true,
+              "completedAt": "2026-06-27T07:08:51.915Z"
+            },
+            {
+              "id": "sub-usr_2b59b9e1-9-3",
+              "title": "Connect Google OAuth 2.0 flow using client-side GIS wrapper",
+              "description": "Build secure authentication redirects.",
+              "dueDate": "2026-06-29",
+              "estimatedHours": 4,
+              "completed": true,
+              "completedAt": "2026-06-29T07:08:51.915Z"
+            },
+            {
+              "id": "sub-usr_2b59b9e1-9-4",
+              "title": "Conduct final deployment verification and submit workspace video",
+              "description": "Finalize submission forms and record pitch summary.",
+              "dueDate": "2026-06-30",
+              "estimatedHours": 4,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-26",
+              "task": "Design modular components, navigation paths, and user feedback cards",
+              "durationHours": 4
+            },
+            {
+              "date": "2026-06-27",
+              "task": "Implement backend routes, proxy server ports, and storage databases",
+              "durationHours": 4
+            },
+            {
+              "date": "2026-06-28",
+              "task": "Secure client authentication and synchronize calendar data",
+              "durationHours": 4
+            },
+            {
+              "date": "2026-06-30",
+              "task": "Verify deployment bundle builds and submit final workspace URL",
+              "durationHours": 4
+            }
+          ],
+          "warnings": [
+            "Imminent Submission Deadline: Project must be turned in tomorrow.",
+            "Action Needed: Complete deploy checks to prevent boot crashes."
+          ],
+          "nextBestAction": "Deploy backend to Cloud Run, configure port 3000 mapping, and test user session flows.",
+          "progressPercentage": 75,
+          "productivityScore": 75,
+          "createdAt": "2026-06-29T07:08:51.915Z",
+          "updatedAt": "2026-06-29T08:23:21.322Z"
+        },
+        {
+          "id": "goal-usr_2b59b9e1-10",
+          "userId": "usr_2b59b9e1",
+          "title": "Finish Master's Thesis Presentation",
+          "deadline": "2026-06-30",
+          "difficulty": "high",
+          "availableHoursPerDay": 6,
+          "description": "Finalize slide deck and speech delivery for Master's in Computer Science defense.",
+          "goalSummary": "Synthesize research methodologies, compile validation graphs, and rehearse timing.",
+          "priority": "urgent",
+          "riskLevel": "high",
+          "estimatedEffortHours": 3,
+          "subtasks": [
+            {
+              "id": "sub-usr_2b59b9e1-10-1",
+              "title": "Outline literature review and write down research objectives",
+              "description": "Verify bibliography details and thesis arguments.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 3,
+              "completed": true,
+              "completedAt": "2026-06-27T07:08:51.915Z"
+            },
+            {
+              "id": "sub-usr_2b59b9e1-10-2",
+              "title": "Compile experiment results and format validation bar charts",
+              "description": "Style data comparisons neatly with high resolution labels.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 3,
+              "completed": true,
+              "completedAt": "2026-06-28T07:08:51.915Z"
+            },
+            {
+              "id": "sub-usr_2b59b9e1-10-3",
+              "title": "Draft slides for thesis defense and write key presenter cues",
+              "description": "Synthesize main contributions on slide slides templates.",
+              "dueDate": "2026-06-29",
+              "estimatedHours": 3,
+              "completed": true,
+              "completedAt": "2026-06-29T07:10:05.849Z"
+            },
+            {
+              "id": "sub-usr_2b59b9e1-10-4",
+              "title": "Practice speaking delivery with simulated timer limits",
+              "description": "Run presentation dry runs under twenty minutes constraint.",
+              "dueDate": "2026-06-30",
+              "estimatedHours": 3,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-27",
+              "task": "Compile literature review summaries and state core research problem",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-06-28",
+              "task": "Prepare experiment metrics, validation graphs, and accuracy tables",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-06-29",
+              "task": "Create thesis defense slide templates and draft speaker notes",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-06-30",
+              "task": "Rehearse full presentation timing under strict 20 minutes limit",
+              "durationHours": 3
+            }
+          ],
+          "warnings": [
+            "High Risk of Overrun: Slide preparation and live presentation speech practice must be completed immediately.",
+            "Defense session is tomorrow morning."
+          ],
+          "nextBestAction": "Rehearse the entire presentation speech with a timed timer to ensure it fits under 20 minutes.",
+          "progressPercentage": 75,
+          "productivityScore": 75,
+          "createdAt": "2026-06-29T07:08:51.915Z",
+          "updatedAt": "2026-06-29T08:23:21.322Z"
+        },
+        {
+          "id": "goal-f00359aa-d072-4227-a26e-af050393f61e",
+          "userId": "usr_2b59b9e1",
+          "title": "Job interview final polish",
+          "deadline": "2026-07-03",
+          "difficulty": "medium",
+          "availableHoursPerDay": 0.5,
+          "description": "Focus on behavioral answers, DSA revision, system design talking points, and mock interview rehearsal.",
+          "goalSummary": "Simulation engine constructed a revised timeline to preserve the target of \"Job interview final polish\" under current parameters.",
+          "priority": "high",
+          "riskLevel": "medium",
+          "estimatedEffortHours": 4,
+          "subtasks": [
+            {
+              "id": "sub-b37598f2-2f01-447b-82bd-1d713db7d105",
+              "title": "Map role requirements",
+              "description": "Read the job description for \"Job interview final polish\" and list required skills, likely rounds, and weakest prep areas.",
+              "dueDate": "2026-06-30",
+              "estimatedHours": 1,
+              "completed": true,
+              "completedAt": "2026-06-29T07:13:07.950Z"
+            },
+            {
+              "id": "sub-ca66f977-5369-4b22-9372-e85776900ebe",
+              "title": "Prepare STAR stories",
+              "description": "Write concise STAR answers for ownership, conflict, impact, failure, and technical depth.",
+              "dueDate": "2026-07-01",
+              "estimatedHours": 1,
+              "completed": false
+            },
+            {
+              "id": "sub-22290860-e4d4-457c-943a-d9180d13b4b3",
+              "title": "Run technical drills",
+              "description": "Practice role-matched coding or system-design prompts under a timer and log misses.",
+              "dueDate": "2026-07-02",
+              "estimatedHours": 1,
+              "completed": false
+            },
+            {
+              "id": "sub-2a70d39a-7917-4d4e-b2ce-0b8299651f12",
+              "title": "Rehearse project walkthroughs",
+              "description": "Prepare two project walkthroughs with architecture, tradeoffs, metrics, and your exact contribution.",
+              "dueDate": "2026-07-03",
+              "estimatedHours": 1,
+              "completed": false
+            },
+            {
+              "id": "sub-9b929ab9-9da4-4cf2-995d-c7f047ed4789",
+              "title": "Mock interview and final kit",
+              "description": "Run one mock interview, prepare interviewer questions, and verify time, link, resume, and notes.",
+              "dueDate": "2026-07-03",
+              "estimatedHours": 1,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-30",
+              "task": "Coordinate and execute: Prepare STAR stories",
+              "durationHours": 0.5
+            },
+            {
+              "date": "2026-07-01",
+              "task": "Coordinate and execute: Run technical drills",
+              "durationHours": 0.5
+            },
+            {
+              "date": "2026-07-02",
+              "task": "Coordinate and execute: Rehearse project walkthroughs",
+              "durationHours": 0.5
+            },
+            {
+              "date": "2026-07-03",
+              "task": "Coordinate and execute: Mock interview and final kit",
+              "durationHours": 0.5
+            }
+          ],
+          "warnings": [
+            "Replan successful using simulation engine.",
+            "Adjusted resources to compress remaining 4 task blocks into available schedules.",
+            "High intensity replan: tasks have been rescheduled closer to target date."
+          ],
+          "nextBestAction": "Tackle \"Prepare STAR stories\" immediately to maintain momentum.",
+          "progressPercentage": 20,
+          "productivityScore": 20,
+          "createdAt": "2026-06-29T07:12:57.255Z",
+          "updatedAt": "2026-06-29T08:23:21.322Z"
+        }
+      ],
+      "notifications": [],
+      "billing": [
+        {
+          "id": "bill-1782716784805-1",
+          "userId": "usr_2b59b9e1",
+          "name": "AWS Cloud Infrastructure Billing",
+          "category": "utility",
+          "amount": 84.5,
+          "dueDate": "2026-07-01",
+          "paid": false,
+          "recurring": "monthly"
+        },
+        {
+          "id": "bill-1782716784805-2",
+          "userId": "usr_2b59b9e1",
+          "name": "GitHub Copilot Pro Subscription",
+          "category": "subscription",
+          "amount": 19,
+          "dueDate": "2026-07-04",
+          "paid": false,
+          "recurring": "monthly"
+        },
+        {
+          "id": "bill-1782716784805-3",
+          "userId": "usr_2b59b9e1",
+          "name": "Premium Co-Working Hub Space",
+          "category": "rent",
+          "amount": 320,
+          "dueDate": "2026-07-08",
+          "paid": true,
+          "recurring": "monthly"
+        }
+      ],
+      "name": "Prasantamaity   ",
+      "photoURL": "https://images.unsplash.com/photo-1540569014015-19a7be504e3a?q=80&w=120&auto=format&fit=crop",
+      "jobTitle": "Software Developer",
+      "careerGoal": "Become an expert in AI-augmented engineering",
+      "timezone": "America/Los_Angeles",
+      "preferredWorkingHours": "09:00 - 17:00",
+      "skills": [
+        {
+          "name": "React",
+          "level": 2,
+          "xp": 240
+        },
+        {
+          "name": "TypeScript",
+          "level": 1,
+          "xp": 90
+        },
+        {
+          "name": "Node.js",
+          "level": 1,
+          "xp": 40
+        },
+        {
+          "name": "Gemini APIs",
+          "level": 1,
+          "xp": 10
+        }
+      ],
+      "productivityHistory": [
+        {
+          "date": "2026-06-19",
+          "score": 65
+        },
+        {
+          "date": "2026-06-20",
+          "score": 70
+        },
+        {
+          "date": "2026-06-21",
+          "score": 85
+        },
+        {
+          "date": "2026-06-22",
+          "score": 80
+        },
+        {
+          "date": "2026-06-23",
+          "score": 95
+        }
+      ]
+    },
+    "usr_1b83a0e6": {
+      "uid": "usr_1b83a0e6",
+      "email": "prasantamaity02011964@gmail.com",
+      "goals": [
+        {
+          "id": "goal-usr_1b83a0e6-1",
+          "userId": "usr_1b83a0e6",
+          "title": "Read \"Atomic Habits\" book",
+          "deadline": "2026-06-26",
+          "difficulty": "low",
+          "availableHoursPerDay": 1,
+          "description": "Read James Clear's Atomic Habits to understand systems-based personal productivity and habit building.",
+          "goalSummary": "Establish identity-based habits and construct a 1% daily improvement plan.",
+          "priority": "low",
+          "riskLevel": "low",
+          "estimatedEffortHours": 0,
+          "subtasks": [
+            {
+              "id": "sub-usr_1b83a0e6-1-1",
+              "title": "Purchase or download the book",
+              "description": "Get digital or audio version of the book.",
+              "dueDate": "2026-06-24",
+              "estimatedHours": 1,
+              "completed": true,
+              "completedAt": "2026-06-24T07:18:53.175Z"
+            },
+            {
+              "id": "sub-usr_1b83a0e6-1-2",
+              "title": "Read chapters 1 to 10 on habit loops",
+              "description": "Learn about the cue, craving, response, and reward.",
+              "dueDate": "2026-06-25",
+              "estimatedHours": 2,
+              "completed": true,
+              "completedAt": "2026-06-25T07:18:53.175Z"
+            },
+            {
+              "id": "sub-usr_1b83a0e6-1-3",
+              "title": "Summarize the four laws of behavior change",
+              "description": "Write down key notes for making habits obvious, attractive, easy, and satisfying.",
+              "dueDate": "2026-06-26",
+              "estimatedHours": 1,
+              "completed": true,
+              "completedAt": "2026-06-26T07:18:53.175Z"
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-24",
+              "task": "Purchase or download Atomic Habits book and configure reading environment",
+              "durationHours": 1
+            },
+            {
+              "date": "2026-06-25",
+              "task": "Read chapters 1 to 10 and note habit cues",
+              "durationHours": 2
+            },
+            {
+              "date": "2026-06-26",
+              "task": "Summarize takeaways on four laws of behavior change",
+              "durationHours": 1
+            }
+          ],
+          "warnings": [],
+          "nextBestAction": "Apply the 2-Minute Rule to your next high-priority coding task.",
+          "progressPercentage": 100,
+          "productivityScore": 100,
+          "createdAt": "2026-06-29T07:18:53.175Z",
+          "updatedAt": "2026-06-29T07:24:37.637Z"
+        },
+        {
+          "id": "goal-usr_1b83a0e6-2",
+          "userId": "usr_1b83a0e6",
+          "title": "Organize personal study notes",
+          "deadline": "2026-06-28",
+          "difficulty": "low",
+          "availableHoursPerDay": 2,
+          "description": "Consolidate and digitize loose note papers and scattered markdown files from recent bootcamps.",
+          "goalSummary": "Structure system notes by topic folder and index key code snippets for quick lookup.",
+          "priority": "low",
+          "riskLevel": "low",
+          "estimatedEffortHours": 0,
+          "subtasks": [
+            {
+              "id": "sub-usr_1b83a0e6-2-1",
+              "title": "Collect scattered paper notes and digital files",
+              "description": "Retrieve items from desk drawers, bookmarks, and local desktop downloads.",
+              "dueDate": "2026-06-26",
+              "estimatedHours": 2,
+              "completed": true,
+              "completedAt": "2026-06-26T07:18:53.175Z"
+            },
+            {
+              "id": "sub-usr_1b83a0e6-2-2",
+              "title": "Categorize by subject folders (Frontend, Backend, DevOps)",
+              "description": "Sort files neatly into logical topic folders.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 2,
+              "completed": true,
+              "completedAt": "2026-06-27T07:18:53.175Z"
+            },
+            {
+              "id": "sub-usr_1b83a0e6-2-3",
+              "title": "Digitize core snippets into centralized markdown directory",
+              "description": "Save code templates as searchable snippets.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 2,
+              "completed": true,
+              "completedAt": "2026-06-28T07:18:53.175Z"
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-26",
+              "task": "Gather and index loose bootcamp paper notes",
+              "durationHours": 2
+            },
+            {
+              "date": "2026-06-27",
+              "task": "Sort notes into frontend, backend, and infrastructure folders",
+              "durationHours": 2
+            },
+            {
+              "date": "2026-06-28",
+              "task": "Digitize core snippets into structured markdown folder",
+              "durationHours": 2
+            }
+          ],
+          "warnings": [],
+          "nextBestAction": "Upload the summarized index to your personal backup drive.",
+          "progressPercentage": 100,
+          "productivityScore": 100,
+          "createdAt": "2026-06-29T07:18:53.175Z",
+          "updatedAt": "2026-06-29T07:24:37.637Z"
+        },
+        {
+          "id": "goal-usr_1b83a0e6-3",
+          "userId": "usr_1b83a0e6",
+          "title": "Update LinkedIn profile",
+          "deadline": "2026-07-04",
+          "difficulty": "medium",
+          "availableHoursPerDay": 2,
+          "description": "Optimize professional profile to increase inbound recruiter engagement.",
+          "goalSummary": "Refresh professional summary, list recent project milestones, and request skills endorsements.",
+          "priority": "low",
+          "riskLevel": "low",
+          "estimatedEffortHours": 4,
+          "subtasks": [
+            {
+              "id": "sub-usr_1b83a0e6-3-1",
+              "title": "Rewrite professional headline and about bio section",
+              "description": "Draft an engaging, keywords-optimized professional summary.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 1,
+              "completed": true,
+              "completedAt": "2026-06-28T07:18:53.175Z"
+            },
+            {
+              "id": "sub-usr_1b83a0e6-3-2",
+              "title": "Detail achievements from your latest Hackathon React Frontend project",
+              "description": "Describe technical challenges, frameworks used, and measurable results.",
+              "dueDate": "2026-07-01",
+              "estimatedHours": 2,
+              "completed": false
+            },
+            {
+              "id": "sub-usr_1b83a0e6-3-3",
+              "title": "Request recommendations from former team leads and colleagues",
+              "description": "Send friendly direct outreach asking for recommendations on key achievements.",
+              "dueDate": "2026-07-04",
+              "estimatedHours": 2,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-28",
+              "task": "Draft headlines, professional summaries, and review skills list",
+              "durationHours": 1
+            },
+            {
+              "date": "2026-07-01",
+              "task": "Detail key project outcomes and add relevant visual links",
+              "durationHours": 2
+            },
+            {
+              "date": "2026-07-04",
+              "task": "Send recommendations request outreach to professional circle",
+              "durationHours": 2
+            }
+          ],
+          "warnings": [
+            "Ensure profile photo is up-to-date and professional."
+          ],
+          "nextBestAction": "Draft a personalized message to 3 colleagues requesting skill recommendations.",
+          "progressPercentage": 33,
+          "productivityScore": 33,
+          "createdAt": "2026-06-29T07:18:53.175Z",
+          "updatedAt": "2026-06-29T07:24:37.637Z"
+        },
+        {
+          "id": "goal-usr_1b83a0e6-4",
+          "userId": "usr_1b83a0e6",
+          "title": "Complete Docker fundamentals course",
+          "deadline": "2026-07-03",
+          "difficulty": "medium",
+          "availableHoursPerDay": 3,
+          "description": "Learn containerization basics, multi-stage builds, and docker-compose management.",
+          "goalSummary": "Master core container operations, image optimization, and volume mounts.",
+          "priority": "medium",
+          "riskLevel": "low",
+          "estimatedEffortHours": 3,
+          "subtasks": [
+            {
+              "id": "sub-usr_1b83a0e6-4-1",
+              "title": "Complete lecture modules on Containers vs VMs and Basic Commands",
+              "description": "Watch standard online training modules and practice CLI commands.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 3,
+              "completed": true,
+              "completedAt": "2026-06-27T07:18:53.176Z"
+            },
+            {
+              "id": "sub-usr_1b83a0e6-4-2",
+              "title": "Practice writing Dockerfiles for React and Node.js applications",
+              "description": "Configure layer caching and multi-stage production builds.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 3,
+              "completed": true,
+              "completedAt": "2026-06-28T07:18:53.176Z"
+            },
+            {
+              "id": "sub-usr_1b83a0e6-4-3",
+              "title": "Set up a multi-container database & api flow using Docker Compose",
+              "description": "Coordinate service linkages and configure environment ports.",
+              "dueDate": "2026-07-02",
+              "estimatedHours": 3,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-27",
+              "task": "Watch lectures and practice core Docker terminal commands",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-06-28",
+              "task": "Write optimized multi-stage Dockerfiles for node and client builds",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-02",
+              "task": "Compose container linkages and test environment variables passing",
+              "durationHours": 3
+            }
+          ],
+          "warnings": [
+            "Ensure local Docker Desktop has sufficient system resources allocated."
+          ],
+          "nextBestAction": "Practice creating multi-stage Dockerfiles to minimize asset bundle size.",
+          "progressPercentage": 67,
+          "productivityScore": 67,
+          "createdAt": "2026-06-29T07:18:53.175Z",
+          "updatedAt": "2026-06-29T07:24:37.637Z"
+        },
+        {
+          "id": "goal-usr_1b83a0e6-5",
+          "userId": "usr_1b83a0e6",
+          "title": "Build personal portfolio website",
+          "deadline": "2026-07-07",
+          "difficulty": "high",
+          "availableHoursPerDay": 4,
+          "description": "Create an interactive, accessible portfolio showcasing completed engineering projects.",
+          "goalSummary": "Develop responsive layouts, interactive project bento grids, and contact form handlers.",
+          "priority": "medium",
+          "riskLevel": "low",
+          "estimatedEffortHours": 9,
+          "subtasks": [
+            {
+              "id": "sub-usr_1b83a0e6-5-1",
+              "title": "Design wireframe sketches and draft content copywriting",
+              "description": "Outline layout blueprints and define main taglines.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 3,
+              "completed": true,
+              "completedAt": "2026-06-27T07:18:53.176Z"
+            },
+            {
+              "id": "sub-usr_1b83a0e6-5-2",
+              "title": "Build custom CSS layout structures and interactive bento components",
+              "description": "Style bento elements with modern tailwind gradients.",
+              "dueDate": "2026-07-01",
+              "estimatedHours": 3,
+              "completed": false
+            },
+            {
+              "id": "sub-usr_1b83a0e6-5-3",
+              "title": "Configure contact form with serverless handler integration",
+              "description": "Establish api triggers to receive user messages.",
+              "dueDate": "2026-07-04",
+              "estimatedHours": 3,
+              "completed": false
+            },
+            {
+              "id": "sub-usr_1b83a0e6-5-4",
+              "title": "Deploy the final static build using cloud hosting provider",
+              "description": "Bind custom DNS settings and secure HTTPS endpoints.",
+              "dueDate": "2026-07-07",
+              "estimatedHours": 3,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-27",
+              "task": "Review inspiration designs and write copywriting for projects",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-01",
+              "task": "Implement desktop-first grid styles and dynamic details modals",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-04",
+              "task": "Configure form API endpoints and secure custom domains",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-07",
+              "task": "Build optimized output bundles and push live deployment",
+              "durationHours": 3
+            }
+          ],
+          "warnings": [
+            "Consider page loading performance with compressed media assets."
+          ],
+          "nextBestAction": "Optimize project showcase cards for high contrast and modern typography.",
+          "progressPercentage": 25,
+          "productivityScore": 25,
+          "createdAt": "2026-06-29T07:18:53.175Z",
+          "updatedAt": "2026-06-29T07:24:37.637Z"
+        },
+        {
+          "id": "goal-usr_1b83a0e6-6",
+          "userId": "usr_1b83a0e6",
+          "title": "Learn Terraform basics",
+          "deadline": "2026-07-01",
+          "difficulty": "medium",
+          "availableHoursPerDay": 2,
+          "description": "Understand Infrastructure as Code principles using HashiCorp Configuration Language (HCL).",
+          "goalSummary": "Learn declarative syntax, resource provisioning, state tracking, and remote backend configs.",
+          "priority": "medium",
+          "riskLevel": "medium",
+          "estimatedEffortHours": 4,
+          "subtasks": [
+            {
+              "id": "sub-usr_1b83a0e6-6-1",
+              "title": "Study HCL syntax, providers, and basic resource declarations",
+              "description": "Complete reading modules and practice local code templates.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 2,
+              "completed": true,
+              "completedAt": "2026-06-27T07:18:53.176Z"
+            },
+            {
+              "id": "sub-usr_1b83a0e6-6-2",
+              "title": "Provision local resources using Docker provider locally",
+              "description": "Spin up containers programmatically using terraform configs.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 2,
+              "completed": false
+            },
+            {
+              "id": "sub-usr_1b83a0e6-6-3",
+              "title": "Configure remote state storage with locking using AWS S3 & DynamoDB",
+              "description": "Setup robust state safeguards for remote teams.",
+              "dueDate": "2026-07-01",
+              "estimatedHours": 2,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-27",
+              "task": "Watch syntax introductory modules and review provider structures",
+              "durationHours": 2
+            },
+            {
+              "date": "2026-06-28",
+              "task": "Construct and apply your first local configuration file",
+              "durationHours": 2
+            },
+            {
+              "date": "2026-07-01",
+              "task": "Configure cloud backend storage and test state locking",
+              "durationHours": 2
+            }
+          ],
+          "warnings": [
+            "Delayed Milestone: 'Provision local resources' was set for yesterday but remains pending.",
+            "Short timeline: 2 days remaining to complete the rest of the course modules."
+          ],
+          "nextBestAction": "Complete the local Docker provider resource provisioning exercise immediately.",
+          "progressPercentage": 33,
+          "productivityScore": 33,
+          "createdAt": "2026-06-29T07:18:53.175Z",
+          "updatedAt": "2026-06-29T07:24:37.637Z"
+        },
+        {
+          "id": "goal-usr_1b83a0e6-7",
+          "userId": "usr_1b83a0e6",
+          "title": "Prepare for software engineering interview",
+          "deadline": "2026-06-30",
+          "difficulty": "high",
+          "availableHoursPerDay": 8,
+          "description": "Technical and behavioral preparation for upcoming major platform role.",
+          "goalSummary": "Review high-frequency coding patterns, scale-out architectures, and soft skills answers.",
+          "priority": "high",
+          "riskLevel": "high",
+          "estimatedEffortHours": 8,
+          "subtasks": [
+            {
+              "id": "sub-usr_1b83a0e6-7-1",
+              "title": "Revise arrays, hash maps, trees, and graphs algorithmic patterns",
+              "description": "Practice top high-frequency coding problems focusing on optimal complexity.",
+              "dueDate": "2026-06-26",
+              "estimatedHours": 4,
+              "completed": true,
+              "completedAt": "2026-06-26T07:18:53.176Z"
+            },
+            {
+              "id": "sub-usr_1b83a0e6-7-2",
+              "title": "Draft STAR-method responses for top behavioral leadership scenarios",
+              "description": "Structure answers for soft skills, conflict resolution, and leadership lessons.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 4,
+              "completed": true,
+              "completedAt": "2026-06-27T07:18:53.176Z"
+            },
+            {
+              "id": "sub-usr_1b83a0e6-7-3",
+              "title": "Conduct mock technical whiteboard session under timed pressure",
+              "description": "Perform whiteboard mock simulation and evaluate edge cases.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 4,
+              "completed": false
+            },
+            {
+              "id": "sub-usr_1b83a0e6-7-4",
+              "title": "Study system design scaling patterns, load balancers, and caching tiers",
+              "description": "Review multi-region setups, DB replication, and proxy rules.",
+              "dueDate": "2026-06-30",
+              "estimatedHours": 4,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-26",
+              "task": "Revise big-O notation and solve algorithmic patterns",
+              "durationHours": 4
+            },
+            {
+              "date": "2026-06-27",
+              "task": "Formulate clean stories for behavioral questions",
+              "durationHours": 4
+            },
+            {
+              "date": "2026-06-28",
+              "task": "Conduct mock whiteboard technical coding interview sessions",
+              "durationHours": 4
+            },
+            {
+              "date": "2026-06-30",
+              "task": "Revise database replication, caching, and scalable load balancers",
+              "durationHours": 4
+            }
+          ],
+          "warnings": [
+            "Critical Overdue: Mock whiteboard tech session is overdue.",
+            "Extremely high pressure: 1 day left before the interview date."
+          ],
+          "nextBestAction": "Run through a timed 45-minute coding simulation on a dynamic array problem.",
+          "progressPercentage": 50,
+          "productivityScore": 50,
+          "createdAt": "2026-06-29T07:18:53.175Z",
+          "updatedAt": "2026-06-29T07:24:37.637Z"
+        },
+        {
+          "id": "goal-usr_1b83a0e6-8",
+          "userId": "usr_1b83a0e6",
+          "title": "Complete AWS Solutions Architect preparation",
+          "deadline": "2026-07-02",
+          "difficulty": "high",
+          "availableHoursPerDay": 4,
+          "description": "Study core cloud services to pass the AWS Certified Solutions Architect Associate exam.",
+          "goalSummary": "Review architectural best practices across compute, storage, networking, and security tiers.",
+          "priority": "high",
+          "riskLevel": "high",
+          "estimatedEffortHours": 9,
+          "subtasks": [
+            {
+              "id": "sub-usr_1b83a0e6-8-1",
+              "title": "Study AWS global infrastructure, EC2 virtual servers, and IAM roles",
+              "description": "Complete module notes and review policy definitions.",
+              "dueDate": "2026-06-26",
+              "estimatedHours": 3,
+              "completed": true,
+              "completedAt": "2026-06-26T07:18:53.176Z"
+            },
+            {
+              "id": "sub-usr_1b83a0e6-8-2",
+              "title": "Configure isolated VPC subnets, NAT gateways, and routing tables in a lab",
+              "description": "Construct mock architectures and configure network rules.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 3,
+              "completed": false
+            },
+            {
+              "id": "sub-usr_1b83a0e6-8-3",
+              "title": "Practice setup of RDS and DynamoDB multi-region databases",
+              "description": "Set up replication rules and understand failover conditions.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 3,
+              "completed": false
+            },
+            {
+              "id": "sub-usr_1b83a0e6-8-4",
+              "title": "Complete full solutions architect practice test under timed exam rules",
+              "description": "Solve sixty-five complex questions inside the simulator.",
+              "dueDate": "2026-07-02",
+              "estimatedHours": 3,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-26",
+              "task": "Study core computing, billing boundaries, and IAM principles",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-06-27",
+              "task": "Create multi-subnet VPCs and test security rules",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-06-28",
+              "task": "Deploy RDS databases and test load balancing config",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-02",
+              "task": "Take mock solutions architect exam and review incorrect answers",
+              "durationHours": 3
+            }
+          ],
+          "warnings": [
+            "Urgent Schedule Deficit: Multiple cloud labs are behind schedule by 2 days.",
+            "Only 3 days left with 3 major syllabus domains remaining."
+          ],
+          "nextBestAction": "Complete the VPC subnets configuration and routing tables lab today.",
+          "progressPercentage": 25,
+          "productivityScore": 25,
+          "createdAt": "2026-06-29T07:18:53.175Z",
+          "updatedAt": "2026-06-29T07:24:37.637Z"
+        },
+        {
+          "id": "goal-usr_1b83a0e6-9",
+          "userId": "usr_1b83a0e6",
+          "title": "Submit Hackathon Project before deadline",
+          "deadline": "2026-06-30",
+          "difficulty": "high",
+          "availableHoursPerDay": 6,
+          "description": "Submit the Deadline Guardian AI full-stack submission before the official review window closes.",
+          "goalSummary": "Verify backend API stability, polish user dashboard charts, and connect live OAuth sync.",
+          "priority": "urgent",
+          "riskLevel": "high",
+          "estimatedEffortHours": 4,
+          "subtasks": [
+            {
+              "id": "sub-usr_1b83a0e6-9-1",
+              "title": "Implement responsive dashboard views and mobile drawer layout",
+              "description": "Structure layout metrics with clean grid spacing.",
+              "dueDate": "2026-06-26",
+              "estimatedHours": 4,
+              "completed": true,
+              "completedAt": "2026-06-26T07:18:53.176Z"
+            },
+            {
+              "id": "sub-usr_1b83a0e6-9-2",
+              "title": "Wire up backend API endpoints and secure credentials proxy routing",
+              "description": "Establish safe local express server routes.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 4,
+              "completed": true,
+              "completedAt": "2026-06-27T07:18:53.176Z"
+            },
+            {
+              "id": "sub-usr_1b83a0e6-9-3",
+              "title": "Connect Google OAuth 2.0 flow using client-side GIS wrapper",
+              "description": "Build secure authentication redirects.",
+              "dueDate": "2026-06-29",
+              "estimatedHours": 4,
+              "completed": true,
+              "completedAt": "2026-06-29T07:18:53.176Z"
+            },
+            {
+              "id": "sub-usr_1b83a0e6-9-4",
+              "title": "Conduct final deployment verification and submit workspace video",
+              "description": "Finalize submission forms and record pitch summary.",
+              "dueDate": "2026-06-30",
+              "estimatedHours": 4,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-26",
+              "task": "Design modular components, navigation paths, and user feedback cards",
+              "durationHours": 4
+            },
+            {
+              "date": "2026-06-27",
+              "task": "Implement backend routes, proxy server ports, and storage databases",
+              "durationHours": 4
+            },
+            {
+              "date": "2026-06-28",
+              "task": "Secure client authentication and synchronize calendar data",
+              "durationHours": 4
+            },
+            {
+              "date": "2026-06-30",
+              "task": "Verify deployment bundle builds and submit final workspace URL",
+              "durationHours": 4
+            }
+          ],
+          "warnings": [
+            "Imminent Submission Deadline: Project must be turned in tomorrow.",
+            "Action Needed: Complete deploy checks to prevent boot crashes."
+          ],
+          "nextBestAction": "Deploy backend to Cloud Run, configure port 3000 mapping, and test user session flows.",
+          "progressPercentage": 75,
+          "productivityScore": 75,
+          "createdAt": "2026-06-29T07:18:53.175Z",
+          "updatedAt": "2026-06-29T07:24:37.637Z"
+        },
+        {
+          "id": "goal-usr_1b83a0e6-10",
+          "userId": "usr_1b83a0e6",
+          "title": "Finish Master's Thesis Presentation",
+          "deadline": "2026-06-30",
+          "difficulty": "high",
+          "availableHoursPerDay": 6,
+          "description": "Finalize slide deck and speech delivery for Master's in Computer Science defense.",
+          "goalSummary": "Synthesize research methodologies, compile validation graphs, and rehearse timing.",
+          "priority": "urgent",
+          "riskLevel": "high",
+          "estimatedEffortHours": 6,
+          "subtasks": [
+            {
+              "id": "sub-usr_1b83a0e6-10-1",
+              "title": "Outline literature review and write down research objectives",
+              "description": "Verify bibliography details and thesis arguments.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 3,
+              "completed": true,
+              "completedAt": "2026-06-27T07:18:53.176Z"
+            },
+            {
+              "id": "sub-usr_1b83a0e6-10-2",
+              "title": "Compile experiment results and format validation bar charts",
+              "description": "Style data comparisons neatly with high resolution labels.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 3,
+              "completed": true,
+              "completedAt": "2026-06-28T07:18:53.176Z"
+            },
+            {
+              "id": "sub-usr_1b83a0e6-10-3",
+              "title": "Draft slides for thesis defense and write key presenter cues",
+              "description": "Synthesize main contributions on slide slides templates.",
+              "dueDate": "2026-06-29",
+              "estimatedHours": 3,
+              "completed": false
+            },
+            {
+              "id": "sub-usr_1b83a0e6-10-4",
+              "title": "Practice speaking delivery with simulated timer limits",
+              "description": "Run presentation dry runs under twenty minutes constraint.",
+              "dueDate": "2026-06-30",
+              "estimatedHours": 3,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-27",
+              "task": "Compile literature review summaries and state core research problem",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-06-28",
+              "task": "Prepare experiment metrics, validation graphs, and accuracy tables",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-06-29",
+              "task": "Create thesis defense slide templates and draft speaker notes",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-06-30",
+              "task": "Rehearse full presentation timing under strict 20 minutes limit",
+              "durationHours": 3
+            }
+          ],
+          "warnings": [
+            "High Risk of Overrun: Slide preparation and live presentation speech practice must be completed immediately.",
+            "Defense session is tomorrow morning."
+          ],
+          "nextBestAction": "Rehearse the entire presentation speech with a timed timer to ensure it fits under 20 minutes.",
+          "progressPercentage": 50,
+          "productivityScore": 50,
+          "createdAt": "2026-06-29T07:18:53.175Z",
+          "updatedAt": "2026-06-29T07:24:37.637Z"
+        }
+      ],
+      "notifications": [],
+      "billing": [
+        {
+          "id": "bill-1782717533156-1",
+          "userId": "usr_1b83a0e6",
+          "name": "AWS Cloud Infrastructure Billing",
+          "category": "utility",
+          "amount": 84.5,
+          "dueDate": "2026-07-01",
+          "paid": false,
+          "recurring": "monthly"
+        },
+        {
+          "id": "bill-1782717533156-2",
+          "userId": "usr_1b83a0e6",
+          "name": "GitHub Copilot Pro Subscription",
+          "category": "subscription",
+          "amount": 19,
+          "dueDate": "2026-07-04",
+          "paid": false,
+          "recurring": "monthly"
+        },
+        {
+          "id": "bill-1782717533156-3",
+          "userId": "usr_1b83a0e6",
+          "name": "Premium Co-Working Hub Space",
+          "category": "rent",
+          "amount": 320,
+          "dueDate": "2026-07-08",
+          "paid": true,
+          "recurring": "monthly"
+        }
+      ],
+      "name": "Prasantamaity        ",
+      "jobTitle": "Software Developer",
+      "careerGoal": "Become an expert in AI-augmented engineering",
+      "timezone": "America/Los_Angeles",
+      "preferredWorkingHours": "09:00 - 17:00",
+      "skills": [
+        {
+          "name": "React",
+          "level": 2,
+          "xp": 240
+        },
+        {
+          "name": "TypeScript",
+          "level": 1,
+          "xp": 90
+        },
+        {
+          "name": "Node.js",
+          "level": 1,
+          "xp": 40
+        },
+        {
+          "name": "Gemini APIs",
+          "level": 1,
+          "xp": 10
+        }
+      ],
+      "productivityHistory": [
+        {
+          "date": "2026-06-19",
+          "score": 65
+        },
+        {
+          "date": "2026-06-20",
+          "score": 70
+        },
+        {
+          "date": "2026-06-21",
+          "score": 85
+        },
+        {
+          "date": "2026-06-22",
+          "score": 80
+        },
+        {
+          "date": "2026-06-23",
+          "score": 95
+        }
+      ]
+    },
+    "usr_384c2608": {
+      "uid": "usr_384c2608",
+      "email": "usr_384c2608",
+      "name": "Demo User",
+      "goals": [],
+      "notifications": [],
+      "billing": [],
+      "jobTitle": "Software Developer",
+      "careerGoal": "Become an expert in AI-augmented engineering",
+      "timezone": "America/Los_Angeles",
+      "preferredWorkingHours": "09:00 - 17:00",
+      "skills": [
+        {
+          "name": "React",
+          "level": 2,
+          "xp": 240
+        },
+        {
+          "name": "TypeScript",
+          "level": 1,
+          "xp": 90
+        },
+        {
+          "name": "Node.js",
+          "level": 1,
+          "xp": 40
+        },
+        {
+          "name": "Gemini APIs",
+          "level": 1,
+          "xp": 10
+        }
+      ],
+      "productivityHistory": [
+        {
+          "date": "2026-06-19",
+          "score": 65
+        },
+        {
+          "date": "2026-06-20",
+          "score": 70
+        },
+        {
+          "date": "2026-06-21",
+          "score": 85
+        },
+        {
+          "date": "2026-06-22",
+          "score": 80
+        },
+        {
+          "date": "2026-06-23",
+          "score": 95
+        }
+      ]
+    },
+    "kqxs96TpYxSIhR68lJlAoWErW6l2": {
+      "uid": "kqxs96TpYxSIhR68lJlAoWErW6l2",
+      "email": "farmbot394@gmail.com",
+      "username": "pmaity1995",
+      "name": "PATHIKRIT MAITY",
+      "goals": [
+        {
+          "id": "goal-3c048343-2d4e-454c-9ee3-5556e6ed9f5b",
+          "userId": "kqxs96TpYxSIhR68lJlAoWErW6l2",
+          "title": "Thesis submission",
+          "deadline": "2026-10-15",
+          "difficulty": "medium",
+          "availableHoursPerDay": 3,
+          "description": "",
+          "goalSummary": "Complete and submit the thesis by the 2026-10-15 deadline, allocating 3 hours daily for research, writing, and revision.",
+          "priority": "high",
+          "riskLevel": "medium",
+          "estimatedEffortHours": 190,
+          "subtasks": [
+            {
+              "id": "sub-54ab42b5-fc41-43af-9a08-ce53b5b94f79",
+              "title": "Literature Review & Outline Refinement",
+              "description": "Finalize literature review, identify gaps, and refine the complete thesis outline with detailed section headings.",
+              "dueDate": "2026-07-10",
+              "estimatedHours": 20,
+              "completed": true,
+              "completedAt": "2026-06-29T13:36:56.561Z"
+            },
+            {
+              "id": "sub-53e6452c-b6eb-43e8-94f7-012fb8f1e8f6",
+              "title": "Write Chapter 1: Introduction & Background",
+              "description": "Draft the introduction, provide necessary background information, and clearly state the research problem and objectives.",
+              "dueDate": "2026-07-25",
+              "estimatedHours": 30,
+              "completed": true,
+              "completedAt": "2026-06-29T13:37:02.493Z"
+            },
+            {
+              "id": "sub-a8461806-9d42-4942-a468-2abf9d173bb7",
+              "title": "Write Chapter 2: Methodology",
+              "description": "Detail the research design, participants/materials, data collection procedures, and data analysis methods.",
+              "dueDate": "2026-08-15",
+              "estimatedHours": 40,
+              "completed": true,
+              "completedAt": "2026-06-29T13:37:04.956Z"
+            },
+            {
+              "id": "sub-88f9ef84-59b7-4b39-a9f6-52e1e4fe7891",
+              "title": "Write Chapter 3: Results/Findings",
+              "description": "Present the results of the research in a clear and objective manner, using appropriate figures and tables.",
+              "dueDate": "2026-09-10",
+              "estimatedHours": 60,
+              "completed": false
+            },
+            {
+              "id": "sub-560d456a-6c72-4299-b53d-00b1208eb27f",
+              "title": "Write Chapter 4: Discussion",
+              "description": "Interpret the results, relate them to existing literature, discuss implications, and acknowledge limitations.",
+              "dueDate": "2026-09-25",
+              "estimatedHours": 40,
+              "completed": false
+            },
+            {
+              "id": "sub-4d6022c8-f2de-4965-a97f-3304f9aa135d",
+              "title": "Write Chapter 5: Conclusion & Future Work",
+              "description": "Summarize the main findings, restate the significance of the research, and suggest directions for future research.",
+              "dueDate": "2026-10-01",
+              "estimatedHours": 20,
+              "completed": false
+            },
+            {
+              "id": "sub-4b573c46-7b9c-49d5-8d7a-db508ff5acae",
+              "title": "Self-Editing & Initial Proofreading",
+              "description": "Review the entire thesis for logical flow, consistency, clarity, grammar, and spelling errors before advisor submission.",
+              "dueDate": "2026-10-05",
+              "estimatedHours": 20,
+              "completed": false
+            },
+            {
+              "id": "sub-43791de7-a6d4-4fb6-9d12-bb22d10fd0a8",
+              "title": "Incorporate Advisor Feedback",
+              "description": "Integrate feedback received from the thesis advisor, making necessary revisions and improvements.",
+              "dueDate": "2026-10-10",
+              "estimatedHours": 30,
+              "completed": false
+            },
+            {
+              "id": "sub-046ddc70-8d07-42bb-992f-850183582c43",
+              "title": "Formatting & Bibliography Check",
+              "description": "Ensure adherence to institutional formatting guidelines, verify all citations, and finalize the bibliography.",
+              "dueDate": "2026-10-13",
+              "estimatedHours": 10,
+              "completed": false
+            },
+            {
+              "id": "sub-f4874627-d103-4595-9e73-03a056d0cacb",
+              "title": "Final Proofread & Submission Preparation",
+              "description": "Perform one last comprehensive proofread and complete all necessary administrative steps for submission.",
+              "dueDate": "2026-10-14",
+              "estimatedHours": 10,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-29",
+              "task": "Literature Review: Identify core papers and resources.",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-06-30",
+              "task": "Literature Review: Read and annotate primary sources.",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-01",
+              "task": "Literature Review: Synthesize key findings and arguments.",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-02",
+              "task": "Outline Refinement: Draft high-level chapter structures.",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-03",
+              "task": "Outline Refinement: Detail sub-sections and argument flow.",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-04",
+              "task": "Literature Review: Address any gaps identified in initial review.",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-05",
+              "task": "Outline Refinement: Review entire outline for coherence and logical progression.",
+              "durationHours": 3
+            }
+          ],
+          "warnings": [
+            "The daily 3-hour commitment needs to be consistent to meet subtask deadlines. Missing days will accumulate significant backlog.",
+            "Advisor feedback turnaround time is not explicitly accounted for. Ensure regular communication with your advisor to prevent delays.",
+            "Risk of burnout is high with continuous daily work on a major project. Schedule small breaks and maintain work-life balance.",
+            "Scope creep can significantly impact progress. Stick closely to the refined outline and research questions."
+          ],
+          "nextBestAction": "Begin by reviewing your existing literature notes and refining your thesis outline, focusing on the main arguments for each chapter.",
+          "progressPercentage": 30,
+          "productivityScore": 30,
+          "createdAt": "2026-06-29T13:36:30.820Z",
+          "updatedAt": "2026-06-30T13:37:06.532Z"
+        }
+      ],
+      "notifications": [],
+      "billing": [],
+      "jobTitle": "Software Developer",
+      "careerGoal": "Become an expert in AI-augmented engineering",
+      "timezone": "Asia/Kolkata",
+      "preferredWorkingHours": "09:00 - 17:00",
+      "skills": [
+        {
+          "name": "React",
+          "level": 2,
+          "xp": 240
+        },
+        {
+          "name": "TypeScript",
+          "level": 1,
+          "xp": 90
+        },
+        {
+          "name": "Node.js",
+          "level": 1,
+          "xp": 40
+        },
+        {
+          "name": "Gemini APIs",
+          "level": 1,
+          "xp": 10
+        }
+      ],
+      "productivityHistory": [
+        {
+          "date": "2026-06-29",
+          "score": 0
+        }
+      ]
+    },
+    "sCct8JlStUMJtwZk6WpGc0R0Q5P2": {
+      "uid": "sCct8JlStUMJtwZk6WpGc0R0Q5P2",
+      "email": "pmaity1995@rediffmail.com",
+      "username": "pmaity1996",
+      "name": "PATHIKRIT MAITY",
+      "goals": [
+        {
+          "id": "goal-5cb52b8c-f104-4dce-9ef8-71f3d6495ade",
+          "userId": "sCct8JlStUMJtwZk6WpGc0R0Q5P2",
+          "title": "Hackathon submission",
+          "deadline": "2026-07-04",
+          "difficulty": "high",
+          "availableHoursPerDay": 3,
+          "description": "",
+          "goalSummary": "Develop and submit a functional software project for a hackathon within the 4-day timeframe.",
+          "priority": "urgent",
+          "riskLevel": "high",
+          "estimatedEffortHours": 12,
+          "subtasks": [
+            {
+              "id": "sub-81a8e678-01af-4fd2-8a86-d18d3537febd",
+              "title": "Define project scope and tech stack",
+              "description": "Select the project idea and identify necessary frameworks or libraries.",
+              "dueDate": "2026-06-30",
+              "estimatedHours": 1,
+              "completed": false
+            },
+            {
+              "id": "sub-4337cd8d-ebcc-474f-81e3-b235d24f7db4",
+              "title": "Core functionality development",
+              "description": "Build the MVP core features to ensure baseline requirement compliance.",
+              "dueDate": "2026-07-02",
+              "estimatedHours": 6,
+              "completed": false
+            },
+            {
+              "id": "sub-eec6111f-389b-4708-b931-9361a87a050d",
+              "title": "UI/UX polish and bug fixes",
+              "description": "Refine interface design and squash critical bugs.",
+              "dueDate": "2026-07-03",
+              "estimatedHours": 3,
+              "completed": false
+            },
+            {
+              "id": "sub-d0b81b34-2840-4b19-9e5c-18e038f99ca7",
+              "title": "Final documentation and submission",
+              "description": "Prepare the readme, project video, and submit via the hackathon portal.",
+              "dueDate": "2026-07-04",
+              "estimatedHours": 2,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-30",
+              "task": "Define project scope and set up development environment.",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-01",
+              "task": "Develop core features.",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-02",
+              "task": "Complete core feature set and begin integration testing.",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-03",
+              "task": "UI/UX styling and final bug fixes.",
+              "durationHours": 3
+            }
+          ],
+          "warnings": [
+            "Tight 4-day deadline for a high-difficulty project leaves little room for unexpected technical blockers.",
+            "Scope creep is the primary risk; focus strictly on MVP features."
+          ],
+          "nextBestAction": "Outline the minimum viable product features that can be completed within 12 hours of total coding time.",
+          "progressPercentage": 0,
+          "productivityScore": 0,
+          "createdAt": "2026-06-30T13:43:15.856Z",
+          "updatedAt": "2026-06-30T14:24:44.044Z"
+        }
+      ],
+      "notifications": [],
+      "billing": [],
+      "jobTitle": "Software Developer",
+      "careerGoal": "Become an expert in AI-augmented engineering",
+      "timezone": "Asia/Kolkata",
+      "preferredWorkingHours": "09:00 - 17:00",
+      "skills": [
+        {
+          "name": "React",
+          "level": 2,
+          "xp": 240
+        },
+        {
+          "name": "TypeScript",
+          "level": 1,
+          "xp": 90
+        },
+        {
+          "name": "Node.js",
+          "level": 1,
+          "xp": 40
+        },
+        {
+          "name": "Gemini APIs",
+          "level": 1,
+          "xp": 10
+        }
+      ],
+      "productivityHistory": [
+        {
+          "date": "2026-06-30",
+          "score": 0
+        }
+      ],
+      "photoURL": "https://firebasestorage.googleapis.com/v0/b/deadline-guardian-ai-bd293.firebasestorage.app/o/users%2FsCct8JlStUMJtwZk6WpGc0R0Q5P2%2Fprofile%2Favatar-1782827123105.jpg?alt=media&token=50e3b0c4-31cc-46fa-861d-6ccc9800e328",
+      "gmailTasks": []
+    },
+    "dg-browser-1782828092072": {
+      "uid": "dg-browser-1782828092072",
+      "email": "dg-browser-1782828092072@example.com",
+      "username": "dg-browser-1782828",
+      "name": "Browser QA User",
+      "goals": [
+        {
+          "id": "goal-dg-browser-1782828092072-1",
+          "userId": "dg-browser-1782828092072",
+          "title": "Read \"Atomic Habits\" book",
+          "deadline": "2026-06-27",
+          "difficulty": "low",
+          "availableHoursPerDay": 1,
+          "description": "Read James Clear's Atomic Habits to understand systems-based personal productivity and habit building.",
+          "goalSummary": "Establish identity-based habits and construct a 1% daily improvement plan.",
+          "priority": "low",
+          "riskLevel": "low",
+          "estimatedEffortHours": 0,
+          "subtasks": [
+            {
+              "id": "sub-dg-browser-1782828092072-1-1",
+              "title": "Purchase or download the book",
+              "description": "Get digital or audio version of the book.",
+              "dueDate": "2026-06-25",
+              "estimatedHours": 1,
+              "completed": true,
+              "completedAt": "2026-06-25T14:03:58.600Z"
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-1-2",
+              "title": "Read chapters 1 to 10 on habit loops",
+              "description": "Learn about the cue, craving, response, and reward.",
+              "dueDate": "2026-06-26",
+              "estimatedHours": 2,
+              "completed": true,
+              "completedAt": "2026-06-26T14:03:58.600Z"
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-1-3",
+              "title": "Summarize the four laws of behavior change",
+              "description": "Write down key notes for making habits obvious, attractive, easy, and satisfying.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 1,
+              "completed": true,
+              "completedAt": "2026-06-27T14:03:58.600Z"
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-25",
+              "task": "Purchase or download Atomic Habits book and configure reading environment",
+              "durationHours": 1
+            },
+            {
+              "date": "2026-06-26",
+              "task": "Read chapters 1 to 10 and note habit cues",
+              "durationHours": 2
+            },
+            {
+              "date": "2026-06-27",
+              "task": "Summarize takeaways on four laws of behavior change",
+              "durationHours": 1
+            }
+          ],
+          "warnings": [],
+          "nextBestAction": "Apply the 2-Minute Rule to your next high-priority coding task.",
+          "progressPercentage": 100,
+          "productivityScore": 100,
+          "createdAt": "2026-06-30T14:03:58.600Z",
+          "updatedAt": "2026-06-30T14:13:00.266Z"
+        },
+        {
+          "id": "goal-dg-browser-1782828092072-2",
+          "userId": "dg-browser-1782828092072",
+          "title": "Organize personal study notes",
+          "deadline": "2026-06-29",
+          "difficulty": "low",
+          "availableHoursPerDay": 2,
+          "description": "Consolidate and digitize loose note papers and scattered markdown files from recent bootcamps.",
+          "goalSummary": "Structure system notes by topic folder and index key code snippets for quick lookup.",
+          "priority": "low",
+          "riskLevel": "low",
+          "estimatedEffortHours": 0,
+          "subtasks": [
+            {
+              "id": "sub-dg-browser-1782828092072-2-1",
+              "title": "Collect scattered paper notes and digital files",
+              "description": "Retrieve items from desk drawers, bookmarks, and local desktop downloads.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 2,
+              "completed": true,
+              "completedAt": "2026-06-27T14:03:58.600Z"
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-2-2",
+              "title": "Categorize by subject folders (Frontend, Backend, DevOps)",
+              "description": "Sort files neatly into logical topic folders.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 2,
+              "completed": true,
+              "completedAt": "2026-06-28T14:03:58.600Z"
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-2-3",
+              "title": "Digitize core snippets into centralized markdown directory",
+              "description": "Save code templates as searchable snippets.",
+              "dueDate": "2026-06-29",
+              "estimatedHours": 2,
+              "completed": true,
+              "completedAt": "2026-06-29T14:03:58.600Z"
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-27",
+              "task": "Gather and index loose bootcamp paper notes",
+              "durationHours": 2
+            },
+            {
+              "date": "2026-06-28",
+              "task": "Sort notes into frontend, backend, and infrastructure folders",
+              "durationHours": 2
+            },
+            {
+              "date": "2026-06-29",
+              "task": "Digitize core snippets into structured markdown folder",
+              "durationHours": 2
+            }
+          ],
+          "warnings": [],
+          "nextBestAction": "Upload the summarized index to your personal backup drive.",
+          "progressPercentage": 100,
+          "productivityScore": 100,
+          "createdAt": "2026-06-30T14:03:58.600Z",
+          "updatedAt": "2026-06-30T14:13:00.266Z"
+        },
+        {
+          "id": "goal-dg-browser-1782828092072-3",
+          "userId": "dg-browser-1782828092072",
+          "title": "Update LinkedIn profile",
+          "deadline": "2026-07-05",
+          "difficulty": "medium",
+          "availableHoursPerDay": 2,
+          "description": "Optimize professional profile to increase inbound recruiter engagement.",
+          "goalSummary": "Refresh professional summary, list recent project milestones, and request skills endorsements.",
+          "priority": "low",
+          "riskLevel": "low",
+          "estimatedEffortHours": 4,
+          "subtasks": [
+            {
+              "id": "sub-dg-browser-1782828092072-3-1",
+              "title": "Rewrite professional headline and about bio section",
+              "description": "Draft an engaging, keywords-optimized professional summary.",
+              "dueDate": "2026-06-29",
+              "estimatedHours": 1,
+              "completed": true,
+              "completedAt": "2026-06-29T14:03:58.600Z"
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-3-2",
+              "title": "Detail achievements from your latest Hackathon React Frontend project",
+              "description": "Describe technical challenges, frameworks used, and measurable results.",
+              "dueDate": "2026-07-02",
+              "estimatedHours": 2,
+              "completed": false
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-3-3",
+              "title": "Request recommendations from former team leads and colleagues",
+              "description": "Send friendly direct outreach asking for recommendations on key achievements.",
+              "dueDate": "2026-07-05",
+              "estimatedHours": 2,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-29",
+              "task": "Draft headlines, professional summaries, and review skills list",
+              "durationHours": 1
+            },
+            {
+              "date": "2026-07-02",
+              "task": "Detail key project outcomes and add relevant visual links",
+              "durationHours": 2
+            },
+            {
+              "date": "2026-07-05",
+              "task": "Send recommendations request outreach to professional circle",
+              "durationHours": 2
+            }
+          ],
+          "warnings": [
+            "Ensure profile photo is up-to-date and professional."
+          ],
+          "nextBestAction": "Draft a personalized message to 3 colleagues requesting skill recommendations.",
+          "progressPercentage": 33,
+          "productivityScore": 33,
+          "createdAt": "2026-06-30T14:03:58.600Z",
+          "updatedAt": "2026-06-30T14:13:00.266Z"
+        },
+        {
+          "id": "goal-dg-browser-1782828092072-4",
+          "userId": "dg-browser-1782828092072",
+          "title": "Complete Docker fundamentals course",
+          "deadline": "2026-07-04",
+          "difficulty": "medium",
+          "availableHoursPerDay": 3,
+          "description": "Learn containerization basics, multi-stage builds, and docker-compose management.",
+          "goalSummary": "Master core container operations, image optimization, and volume mounts.",
+          "priority": "medium",
+          "riskLevel": "low",
+          "estimatedEffortHours": 3,
+          "subtasks": [
+            {
+              "id": "sub-dg-browser-1782828092072-4-1",
+              "title": "Complete lecture modules on Containers vs VMs and Basic Commands",
+              "description": "Watch standard online training modules and practice CLI commands.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 3,
+              "completed": true,
+              "completedAt": "2026-06-28T14:03:58.600Z"
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-4-2",
+              "title": "Practice writing Dockerfiles for React and Node.js applications",
+              "description": "Configure layer caching and multi-stage production builds.",
+              "dueDate": "2026-06-29",
+              "estimatedHours": 3,
+              "completed": true,
+              "completedAt": "2026-06-29T14:03:58.601Z"
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-4-3",
+              "title": "Set up a multi-container database & api flow using Docker Compose",
+              "description": "Coordinate service linkages and configure environment ports.",
+              "dueDate": "2026-07-03",
+              "estimatedHours": 3,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-28",
+              "task": "Watch lectures and practice core Docker terminal commands",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-06-29",
+              "task": "Write optimized multi-stage Dockerfiles for node and client builds",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-03",
+              "task": "Compose container linkages and test environment variables passing",
+              "durationHours": 3
+            }
+          ],
+          "warnings": [
+            "Ensure local Docker Desktop has sufficient system resources allocated."
+          ],
+          "nextBestAction": "Practice creating multi-stage Dockerfiles to minimize asset bundle size.",
+          "progressPercentage": 67,
+          "productivityScore": 67,
+          "createdAt": "2026-06-30T14:03:58.600Z",
+          "updatedAt": "2026-06-30T14:13:00.266Z"
+        },
+        {
+          "id": "goal-dg-browser-1782828092072-5",
+          "userId": "dg-browser-1782828092072",
+          "title": "Build personal portfolio website",
+          "deadline": "2026-07-08",
+          "difficulty": "high",
+          "availableHoursPerDay": 4,
+          "description": "Create an interactive, accessible portfolio showcasing completed engineering projects.",
+          "goalSummary": "Develop responsive layouts, interactive project bento grids, and contact form handlers.",
+          "priority": "medium",
+          "riskLevel": "low",
+          "estimatedEffortHours": 9,
+          "subtasks": [
+            {
+              "id": "sub-dg-browser-1782828092072-5-1",
+              "title": "Design wireframe sketches and draft content copywriting",
+              "description": "Outline layout blueprints and define main taglines.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 3,
+              "completed": true,
+              "completedAt": "2026-06-28T14:03:58.601Z"
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-5-2",
+              "title": "Build custom CSS layout structures and interactive bento components",
+              "description": "Style bento elements with modern tailwind gradients.",
+              "dueDate": "2026-07-02",
+              "estimatedHours": 3,
+              "completed": false
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-5-3",
+              "title": "Configure contact form with serverless handler integration",
+              "description": "Establish api triggers to receive user messages.",
+              "dueDate": "2026-07-05",
+              "estimatedHours": 3,
+              "completed": false
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-5-4",
+              "title": "Deploy the final static build using cloud hosting provider",
+              "description": "Bind custom DNS settings and secure HTTPS endpoints.",
+              "dueDate": "2026-07-08",
+              "estimatedHours": 3,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-28",
+              "task": "Review inspiration designs and write copywriting for projects",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-02",
+              "task": "Implement desktop-first grid styles and dynamic details modals",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-05",
+              "task": "Configure form API endpoints and secure custom domains",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-08",
+              "task": "Build optimized output bundles and push live deployment",
+              "durationHours": 3
+            }
+          ],
+          "warnings": [
+            "Consider page loading performance with compressed media assets."
+          ],
+          "nextBestAction": "Optimize project showcase cards for high contrast and modern typography.",
+          "progressPercentage": 25,
+          "productivityScore": 25,
+          "createdAt": "2026-06-30T14:03:58.600Z",
+          "updatedAt": "2026-06-30T14:13:00.266Z"
+        },
+        {
+          "id": "goal-dg-browser-1782828092072-6",
+          "userId": "dg-browser-1782828092072",
+          "title": "Learn Terraform basics",
+          "deadline": "2026-07-02",
+          "difficulty": "medium",
+          "availableHoursPerDay": 2,
+          "description": "Understand Infrastructure as Code principles using HashiCorp Configuration Language (HCL).",
+          "goalSummary": "Learn declarative syntax, resource provisioning, state tracking, and remote backend configs.",
+          "priority": "medium",
+          "riskLevel": "medium",
+          "estimatedEffortHours": 4,
+          "subtasks": [
+            {
+              "id": "sub-dg-browser-1782828092072-6-1",
+              "title": "Study HCL syntax, providers, and basic resource declarations",
+              "description": "Complete reading modules and practice local code templates.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 2,
+              "completed": true,
+              "completedAt": "2026-06-28T14:03:58.601Z"
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-6-2",
+              "title": "Provision local resources using Docker provider locally",
+              "description": "Spin up containers programmatically using terraform configs.",
+              "dueDate": "2026-06-29",
+              "estimatedHours": 2,
+              "completed": false
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-6-3",
+              "title": "Configure remote state storage with locking using AWS S3 & DynamoDB",
+              "description": "Setup robust state safeguards for remote teams.",
+              "dueDate": "2026-07-02",
+              "estimatedHours": 2,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-28",
+              "task": "Watch syntax introductory modules and review provider structures",
+              "durationHours": 2
+            },
+            {
+              "date": "2026-06-29",
+              "task": "Construct and apply your first local configuration file",
+              "durationHours": 2
+            },
+            {
+              "date": "2026-07-02",
+              "task": "Configure cloud backend storage and test state locking",
+              "durationHours": 2
+            }
+          ],
+          "warnings": [
+            "Delayed Milestone: 'Provision local resources' was set for yesterday but remains pending.",
+            "Short timeline: 2 days remaining to complete the rest of the course modules."
+          ],
+          "nextBestAction": "Complete the local Docker provider resource provisioning exercise immediately.",
+          "progressPercentage": 33,
+          "productivityScore": 33,
+          "createdAt": "2026-06-30T14:03:58.600Z",
+          "updatedAt": "2026-06-30T14:13:00.266Z"
+        },
+        {
+          "id": "goal-dg-browser-1782828092072-7",
+          "userId": "dg-browser-1782828092072",
+          "title": "Prepare for software engineering interview",
+          "deadline": "2026-07-01",
+          "difficulty": "high",
+          "availableHoursPerDay": 8,
+          "description": "Technical and behavioral preparation for upcoming major platform role.",
+          "goalSummary": "Review high-frequency coding patterns, scale-out architectures, and soft skills answers.",
+          "priority": "high",
+          "riskLevel": "high",
+          "estimatedEffortHours": 8,
+          "subtasks": [
+            {
+              "id": "sub-dg-browser-1782828092072-7-1",
+              "title": "Revise arrays, hash maps, trees, and graphs algorithmic patterns",
+              "description": "Practice top high-frequency coding problems focusing on optimal complexity.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 4,
+              "completed": true,
+              "completedAt": "2026-06-27T14:03:58.601Z"
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-7-2",
+              "title": "Draft STAR-method responses for top behavioral leadership scenarios",
+              "description": "Structure answers for soft skills, conflict resolution, and leadership lessons.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 4,
+              "completed": true,
+              "completedAt": "2026-06-28T14:03:58.601Z"
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-7-3",
+              "title": "Conduct mock technical whiteboard session under timed pressure",
+              "description": "Perform whiteboard mock simulation and evaluate edge cases.",
+              "dueDate": "2026-06-29",
+              "estimatedHours": 4,
+              "completed": false
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-7-4",
+              "title": "Study system design scaling patterns, load balancers, and caching tiers",
+              "description": "Review multi-region setups, DB replication, and proxy rules.",
+              "dueDate": "2026-07-01",
+              "estimatedHours": 4,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-27",
+              "task": "Revise big-O notation and solve algorithmic patterns",
+              "durationHours": 4
+            },
+            {
+              "date": "2026-06-28",
+              "task": "Formulate clean stories for behavioral questions",
+              "durationHours": 4
+            },
+            {
+              "date": "2026-06-29",
+              "task": "Conduct mock whiteboard technical coding interview sessions",
+              "durationHours": 4
+            },
+            {
+              "date": "2026-07-01",
+              "task": "Revise database replication, caching, and scalable load balancers",
+              "durationHours": 4
+            }
+          ],
+          "warnings": [
+            "Critical Overdue: Mock whiteboard tech session is overdue.",
+            "Extremely high pressure: 1 day left before the interview date."
+          ],
+          "nextBestAction": "Run through a timed 45-minute coding simulation on a dynamic array problem.",
+          "progressPercentage": 50,
+          "productivityScore": 50,
+          "createdAt": "2026-06-30T14:03:58.600Z",
+          "updatedAt": "2026-06-30T14:13:00.266Z"
+        },
+        {
+          "id": "goal-dg-browser-1782828092072-8",
+          "userId": "dg-browser-1782828092072",
+          "title": "Complete AWS Solutions Architect preparation",
+          "deadline": "2026-07-03",
+          "difficulty": "high",
+          "availableHoursPerDay": 4,
+          "description": "Study core cloud services to pass the AWS Certified Solutions Architect Associate exam.",
+          "goalSummary": "Review architectural best practices across compute, storage, networking, and security tiers.",
+          "priority": "high",
+          "riskLevel": "high",
+          "estimatedEffortHours": 9,
+          "subtasks": [
+            {
+              "id": "sub-dg-browser-1782828092072-8-1",
+              "title": "Study AWS global infrastructure, EC2 virtual servers, and IAM roles",
+              "description": "Complete module notes and review policy definitions.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 3,
+              "completed": true,
+              "completedAt": "2026-06-27T14:03:58.601Z"
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-8-2",
+              "title": "Configure isolated VPC subnets, NAT gateways, and routing tables in a lab",
+              "description": "Construct mock architectures and configure network rules.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 3,
+              "completed": false
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-8-3",
+              "title": "Practice setup of RDS and DynamoDB multi-region databases",
+              "description": "Set up replication rules and understand failover conditions.",
+              "dueDate": "2026-06-29",
+              "estimatedHours": 3,
+              "completed": false
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-8-4",
+              "title": "Complete full solutions architect practice test under timed exam rules",
+              "description": "Solve sixty-five complex questions inside the simulator.",
+              "dueDate": "2026-07-03",
+              "estimatedHours": 3,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-27",
+              "task": "Study core computing, billing boundaries, and IAM principles",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-06-28",
+              "task": "Create multi-subnet VPCs and test security rules",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-06-29",
+              "task": "Deploy RDS databases and test load balancing config",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-03",
+              "task": "Take mock solutions architect exam and review incorrect answers",
+              "durationHours": 3
+            }
+          ],
+          "warnings": [
+            "Urgent Schedule Deficit: Multiple cloud labs are behind schedule by 2 days.",
+            "Only 3 days left with 3 major syllabus domains remaining."
+          ],
+          "nextBestAction": "Complete the VPC subnets configuration and routing tables lab today.",
+          "progressPercentage": 25,
+          "productivityScore": 25,
+          "createdAt": "2026-06-30T14:03:58.600Z",
+          "updatedAt": "2026-06-30T14:13:00.266Z"
+        },
+        {
+          "id": "goal-dg-browser-1782828092072-9",
+          "userId": "dg-browser-1782828092072",
+          "title": "Submit Hackathon Project before deadline",
+          "deadline": "2026-07-01",
+          "difficulty": "high",
+          "availableHoursPerDay": 6,
+          "description": "Submit the Deadline Guardian AI full-stack submission before the official review window closes.",
+          "goalSummary": "Verify backend API stability, polish user dashboard charts, and connect live OAuth sync.",
+          "priority": "urgent",
+          "riskLevel": "high",
+          "estimatedEffortHours": 4,
+          "subtasks": [
+            {
+              "id": "sub-dg-browser-1782828092072-9-1",
+              "title": "Implement responsive dashboard views and mobile drawer layout",
+              "description": "Structure layout metrics with clean grid spacing.",
+              "dueDate": "2026-06-27",
+              "estimatedHours": 4,
+              "completed": true,
+              "completedAt": "2026-06-27T14:03:58.601Z"
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-9-2",
+              "title": "Wire up backend API endpoints and secure credentials proxy routing",
+              "description": "Establish safe local express server routes.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 4,
+              "completed": true,
+              "completedAt": "2026-06-28T14:03:58.601Z"
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-9-3",
+              "title": "Connect Google OAuth 2.0 flow using client-side GIS wrapper",
+              "description": "Build secure authentication redirects.",
+              "dueDate": "2026-06-30",
+              "estimatedHours": 4,
+              "completed": true,
+              "completedAt": "2026-06-30T14:03:58.601Z"
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-9-4",
+              "title": "Conduct final deployment verification and submit workspace video",
+              "description": "Finalize submission forms and record pitch summary.",
+              "dueDate": "2026-07-01",
+              "estimatedHours": 4,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-27",
+              "task": "Design modular components, navigation paths, and user feedback cards",
+              "durationHours": 4
+            },
+            {
+              "date": "2026-06-28",
+              "task": "Implement backend routes, proxy server ports, and storage databases",
+              "durationHours": 4
+            },
+            {
+              "date": "2026-06-29",
+              "task": "Secure client authentication and synchronize calendar data",
+              "durationHours": 4
+            },
+            {
+              "date": "2026-07-01",
+              "task": "Verify deployment bundle builds and submit final workspace URL",
+              "durationHours": 4
+            }
+          ],
+          "warnings": [
+            "Imminent Submission Deadline: Project must be turned in tomorrow.",
+            "Action Needed: Complete deploy checks to prevent boot crashes."
+          ],
+          "nextBestAction": "Deploy backend to Cloud Run, configure port 3000 mapping, and test user session flows.",
+          "progressPercentage": 75,
+          "productivityScore": 75,
+          "createdAt": "2026-06-30T14:03:58.600Z",
+          "updatedAt": "2026-06-30T14:13:00.266Z"
+        },
+        {
+          "id": "goal-dg-browser-1782828092072-10",
+          "userId": "dg-browser-1782828092072",
+          "title": "Finish Master's Thesis Presentation",
+          "deadline": "2026-07-01",
+          "difficulty": "high",
+          "availableHoursPerDay": 6,
+          "description": "Finalize slide deck and speech delivery for Master's in Computer Science defense.",
+          "goalSummary": "Synthesize research methodologies, compile validation graphs, and rehearse timing.",
+          "priority": "urgent",
+          "riskLevel": "high",
+          "estimatedEffortHours": 3,
+          "subtasks": [
+            {
+              "id": "sub-dg-browser-1782828092072-10-1",
+              "title": "Outline literature review and write down research objectives",
+              "description": "Verify bibliography details and thesis arguments.",
+              "dueDate": "2026-06-28",
+              "estimatedHours": 3,
+              "completed": true,
+              "completedAt": "2026-06-28T14:03:58.601Z"
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-10-2",
+              "title": "Compile experiment results and format validation bar charts",
+              "description": "Style data comparisons neatly with high resolution labels.",
+              "dueDate": "2026-06-29",
+              "estimatedHours": 3,
+              "completed": true,
+              "completedAt": "2026-06-29T14:03:58.601Z"
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-10-3",
+              "title": "Draft slides for thesis defense and write key presenter cues",
+              "description": "Synthesize main contributions on slide slides templates.",
+              "dueDate": "2026-06-30",
+              "estimatedHours": 3,
+              "completed": true,
+              "completedAt": "2026-06-30T14:08:35.258Z"
+            },
+            {
+              "id": "sub-dg-browser-1782828092072-10-4",
+              "title": "Practice speaking delivery with simulated timer limits",
+              "description": "Run presentation dry runs under twenty minutes constraint.",
+              "dueDate": "2026-07-01",
+              "estimatedHours": 3,
+              "completed": false
+            }
+          ],
+          "dailyPlan": [
+            {
+              "date": "2026-06-28",
+              "task": "Compile literature review summaries and state core research problem",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-06-29",
+              "task": "Prepare experiment metrics, validation graphs, and accuracy tables",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-06-30",
+              "task": "Create thesis defense slide templates and draft speaker notes",
+              "durationHours": 3
+            },
+            {
+              "date": "2026-07-01",
+              "task": "Rehearse full presentation timing under strict 20 minutes limit",
+              "durationHours": 3
+            }
+          ],
+          "warnings": [
+            "High Risk of Overrun: Slide preparation and live presentation speech practice must be completed immediately.",
+            "Defense session is tomorrow morning."
+          ],
+          "nextBestAction": "Rehearse the entire presentation speech with a timed timer to ensure it fits under 20 minutes.",
+          "progressPercentage": 75,
+          "productivityScore": 75,
+          "createdAt": "2026-06-30T14:03:58.600Z",
+          "updatedAt": "2026-06-30T14:13:00.266Z"
+        }
+      ],
+      "notifications": [
+        {
+          "id": "notif-158f47fb-f9e0-487b-9cb0-bff6c6d8d88f",
+          "type": "recommendation",
+          "message": "Demo workspace loaded with high-fidelity roadmap goals, billing items, and calendar-ready deadline signals.",
+          "timestamp": "Just now",
+          "read": false
+        }
+      ],
+      "billing": [
+        {
+          "id": "bill-1782828238601-1",
+          "userId": "dg-browser-1782828092072",
+          "name": "AWS Cloud Infrastructure Billing",
+          "category": "utility",
+          "amount": 84.5,
+          "dueDate": "2026-07-02",
+          "paid": false,
+          "recurring": "monthly"
+        },
+        {
+          "id": "bill-1782828238601-2",
+          "userId": "dg-browser-1782828092072",
+          "name": "GitHub Copilot Pro Subscription",
+          "category": "subscription",
+          "amount": 19,
+          "dueDate": "2026-07-05",
+          "paid": false,
+          "recurring": "monthly"
+        }
+      ],
+      "gmailTasks": [],
+      "jobTitle": "Software Developer",
+      "careerGoal": "Become an expert in AI-augmented engineering",
+      "timezone": "Asia/Kolkata",
+      "preferredWorkingHours": "09:00 - 17:00",
+      "skills": [
+        {
+          "name": "React",
+          "level": 2,
+          "xp": 240
+        },
+        {
+          "name": "TypeScript",
+          "level": 1,
+          "xp": 90
+        },
+        {
+          "name": "Node.js",
+          "level": 1,
+          "xp": 40
+        },
+        {
+          "name": "Gemini APIs",
+          "level": 1,
+          "xp": 10
+        }
+      ],
+      "productivityHistory": [
+        {
+          "date": "2026-06-30",
+          "score": 0
+        }
+      ]
+    }
+  }
+}

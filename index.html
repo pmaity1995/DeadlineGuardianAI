@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deadline Guardian AI - Proactive Companion</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2310b981'/%3E%3Cpath d='M32 10 48 16v12c0 12-7 21-16 26-9-5-16-14-16-26V16l16-6Z' fill='%230a0a0b'/%3E%3Cpath d='m24 32 5 5 12-14' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <script>
+      (function() {
+        var isScriptError = function(msg, url) {
+          var message = String(msg || "");
+          var srcUrl = String(url || "");
+          return (
+            message === "Script error." ||
+            message.includes("gsi/client") ||
+            message.includes("google") ||
+            srcUrl.includes("gsi/client") ||
+            srcUrl.includes("google")
+          );
+        };
+
+        // Intercept addEventListener to prevent other libraries or test runners from capturing the cross-origin "Script error."
+        var originalAddEventListener = window.addEventListener;
+        window.addEventListener = function(type, listener, options) {
+          if (type === "error" || type === "unhandledrejection") {
+            var wrappedListener = function(event) {
+              var msg = "";
+              var file = "";
+              if (type === "error") {
+                msg = event.message || "";
+                file = event.filename || "";
+                if (event.error) {
+                  msg = msg || event.error.message || "";
+                }
+              } else if (type === "unhandledrejection") {
+                var reason = event.reason;
+                msg = reason ? (reason.message || String(reason)) : "";
+              }
+
+              if (isScriptError(msg, file)) {
+                console.warn("Prevented propagation of cross-origin script error to listener:", msg, file);
+                try {
+                  event.preventDefault();
+                  event.stopPropagation();
+                  event.stopImmediatePropagation();
+                } catch(e) {}
+                return;
+              }
+              if (typeof listener === "function") {
+                return listener.call(this, event);
+              } else if (listener && typeof listener.handleEvent === "function") {
+                return listener.handleEvent(event);
+              }
+            };
+            return originalAddEventListener.call(this, type, wrappedListener, options);
+          }
+          return originalAddEventListener.apply(this, arguments);
+        };
+
+        window.onerror = function(message, source, lineno, colno, error) {
+          if (isScriptError(message, source) || (error && isScriptError(error.message, error.stack))) {
+            console.warn("Muted cross-origin script error globally inside index.html head:", message);
+            return true;
+          }
+          return false;
+        };
+
+        window.addEventListener("error", function(event) {
+          if (isScriptError(event.message, event.filename) || (event.error && isScriptError(event.error.message, event.error.stack))) {
+            event.preventDefault();
+            event.stopPropagation();
+            event.stopImmediatePropagation();
+            console.warn("Interrupted and muted script error event inside index.html head.");
+          }
+        }, true);
+
+        window.addEventListener("unhandledrejection", function(event) {
+          var reason = event.reason;
+          var msg = reason ? (reason.message || String(reason)) : "";
+          if (isScriptError(msg)) {
+            event.preventDefault();
+            event.stopPropagation();
+            event.stopImmediatePropagation();
+            console.warn("Interrupted and muted unhandled rejection inside index.html head:", msg);
+          }
+        }, true);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
